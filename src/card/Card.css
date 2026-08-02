@@ -1,0 +1,21 @@
+.card{
+  width:120px;
+  height:120px;
+  background:#1f1f1f;
+  border:2px solid #333;
+  border-radius:15px;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  font-size:3rem;
+  cursor:pointer;
+
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  border-color:#f4c542;
+}
